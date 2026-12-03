@@ -1,6 +1,6 @@
 <!-- Header Venom Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:052E16,50:047857,100:10B981&height=200&section=header&text=Hello%2C%20I'm%20Nguy%E1%BB%85n%20M%E1%BA%A1nh&fontColor=FFFFFF&fontSize=44&fontAlignY=45" width="100%" alt="Nguyễn Mạnh Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:10B981&height=200&section=header&text=Hello%2C%20I'm%20Nguy%E1%BB%85n%20M%E1%BA%A1nh&fontColor=FFFFFF&fontSize=42&fontAlignY=40" width="100%" alt="Nguyễn Mạnh Header Banner" />
 </div>
 
 <!-- Dynamic Typing Intro -->
@@ -164,5 +164,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:052E16,50:047857,100:10B981&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:10B981&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
